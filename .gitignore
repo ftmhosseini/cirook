@@ -1,0 +1,15 @@
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore virtual environment
+.venv/
+env/
+
+# Ignore IDE files
+.idea/
+.vscode/
+
+# Ignore local data files
+data.json
+last_24h_snapshot.json

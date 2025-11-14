@@ -1,0 +1,6 @@
+{"error":null,
+  "response":{"accountStatementResponse":[
+    {"transactionId":1110768195,"transactionDateTime":"2025-09-22T18:21:20Z","transactionTraceCode":"BCG10364","creditDebit":"DEBIT","branchCode":251,"branchName":"تمرکز اسناد","operatorCode":"BCGUSER","additionalData1":"account_number","additionalData2":"code2","transactionCode":"008","transactionDescription":"انتقالي","realDateTime":"2025-09-22T18:21:20Z","amount":76100000,"balance":23024685862,"channelType":"TELLER","categoryId":null,"comment":null,"hyperLinkType":0,"rowNumber":1,"origKey":null,"channelDateTime":null},
+    {"transactionId":1110768185,"transactionDateTime":"2025-09-22T18:21:20Z","transactionTraceCode":"BCG10364","creditDebit":"DEBIT","branchCode":251,"branchName":"تمرکز اسناد","operatorCode":"BCGUSER","additionalData1":"account_number","additionalData2":"code2","transactionCode":"008","transactionDescription":"انتقالي","realDateTime":"2025-09-22T18:21:20Z","amount":76100000,"balance":23024685862,"channelType":"TELLER","categoryId":null,"comment":null,"hyperLinkType":0,"rowNumber":1,"origKey":null,"channelDateTime":null}
+  ]}
+}
